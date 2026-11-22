@@ -43,9 +43,6 @@ if (isset($_SESSION["id_usuario"])) {
 
 }
 
-// ======================================
-// PROCESAR INICIO DE SESION
-// ======================================
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
